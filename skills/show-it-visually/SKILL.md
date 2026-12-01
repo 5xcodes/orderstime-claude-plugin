@@ -1,6 +1,6 @@
 ---
 name: show-it-visually
-description: Use whenever OrdersTime tools return shop data or make a change - after get_shop, list_products, check_shop_address or any write - to show the result as a picture (shop preview, product cards, address choices, before/after) instead of a wall of text.
+description: Use whenever an OrdersTime owner asks how their shop could or should look (best colours, theme, font, layout, "make it attractive") or OrdersTime tools return shop data or make a change - after get_shop, list_products, check_shop_address or any write - to show it as a picture (shop preview, side-by-side theme choices, product cards, address choices, before/after) instead of a wall of text.
 ---
 
 # Show the shop, don't describe it
@@ -44,6 +44,31 @@ Colour the preview with the shop's theme preset (`look.theme`, background / text
 
 Rounded cards, generous white space, one clear heading font, no shadows heavier than a soft
 hairline. It should look like a real modern shop on a phone (about 390 px wide), centred.
+
+## Choosing colours, theme and font
+
+When the owner asks which colour, theme or font is best — or just "make my shop look better" —
+answer with pictures, not a list of names:
+
+1. Call `get_shop` (once) so the previews use their real logo, name, products and photos.
+2. Pick the 3 presets that fit what they sell, and draw their own shop home page in each, side by
+   side (phone frames, labelled with the preset name), current theme marked "Now":
+   - cakes, sweets, bakery: rose, warm, coral
+   - flowers, gifts, beauty: rose, lavender, plum
+   - fresh food, vegetables, health: fresh, teal, ocean
+   - coffee, chocolate, premium: espresso, midnight, warm
+   - clothing, fashion, jewellery: midnight, slate, plum
+   - anything else: classic, ocean, slate
+   Fit to their logo and photos beats the list: a pink logo on coral looks wrong.
+3. Under each preview, one line on why (e.g. "warm browns feel homemade and match your
+   chocolate photos"), and say which one you would pick.
+4. Paid shops can also choose a heading font (inter, fraunces, poppins, playfair, dmserif, lora,
+   montserrat, nunito, oswald, pacifico, caveat) and category style (circles, tiles, chips): show
+   2–3 heading samples in the chosen theme. Free shops choose the theme only — don't show fonts.
+5. Change nothing until the owner picks; then `set_shop_look` and show the after preview.
+
+There is no custom colour picker — only these presets. If they ask for an exact colour, show the
+closest preset and say so.
 
 ## What to show, by moment
 

@@ -7,8 +7,10 @@ description: Use when an OrdersTime owner wants to change how their online shop 
 
 ## Looks
 
-- Themes and fonts are presets (`set_shop_look`). There is no free colour choice, so suggest the
-  preset that best fits the business and say why in one line.
+- Themes and fonts are presets (`set_shop_look`). There is no free colour choice. When the owner
+  asks what looks best, show 3 previews of their own shop side by side (the `show-it-visually`
+  skill, "Choosing colours, theme and font"), say which you would pick and why, and change it only
+  after they choose.
 - Home-page sections (`set_home_sections`) replace the whole list, so start from what `get_shop`
   returned and change only what the owner asked. A sensible order for most shops: banner, featured
   products, categories, reviews, gallery.
