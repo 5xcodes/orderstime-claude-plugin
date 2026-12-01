@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Use when an OrdersTime shop owner first connects, asks what OrdersTime can do, or asks to look at or improve their online shop.
+description: Use when an OrdersTime shop owner first connects, asks what OrdersTime can do, asks to look at or improve their online shop, or asks for something the OrdersTime tools never reach - customers, orders, payments, team, bank details, taxes - or to delete anything.
 ---
 
 # Get started with an OrdersTime shop

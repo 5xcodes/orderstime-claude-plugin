@@ -5,6 +5,9 @@ description: Use when an OrdersTime owner wants to add, edit, price, describe, p
 
 # Products and categories
 
+Show products as cards with photo, name, price and description (the `show-it-visually` skill,
+"Product cards") — when listing, after adding, after editing and after a photo is set.
+
 ## Adding
 
 - Use `create_product` once per product. Ask for anything that is missing and matters to a buyer:
@@ -32,5 +35,7 @@ description: Use when an OrdersTime owner wants to add, edit, price, describe, p
 
 ## Descriptions
 
-Two or three plain sentences in the shop's language: what it is, what it tastes or looks like, and
+If the owner gave a description, use their words as they are (fix only spelling and capitals).
+Offer a longer version as a suggestion; never write extra sentences into the product unasked.
+When they ask you to write one: two or three plain sentences in the shop's language: what it is, what it tastes or looks like, and
 what it is good for. No claims the owner has not made (organic, sugar-free, same-day delivery).

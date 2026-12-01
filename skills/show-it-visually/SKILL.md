@@ -1,15 +1,47 @@
 ---
 name: show-it-visually
-description: Use whenever an OrdersTime owner asks how their shop could or should look (best colours, theme, font, layout, "make it attractive") or OrdersTime tools return shop data or make a change - after get_shop, list_products, check_shop_address or any write - to show it as a picture (shop preview, side-by-side theme choices, product cards, address choices, before/after) instead of a wall of text.
+description: Use whenever an OrdersTime owner asks how their shop could or should look (best colours, theme, font, layout, "make it attractive") asks to see or list their products, wants a picture or poster to share on WhatsApp / Instagram to get customers, or OrdersTime tools return shop data or make a change - after get_shop, list_products, check_shop_address, create_product, set_product_image or any write - to show it as a picture (shop preview, side-by-side theme choices, product cards with photos, address choices, share poster, before/after) instead of a wall of text.
 ---
 
 # Show the shop, don't describe it
 
 Shop owners decide with their eyes. Whenever an OrdersTime tool returns something worth seeing,
-show it as a visual, then add at most three short lines of text. Where you can make an artifact
-(Claude web, desktop, mobile), make one HTML artifact and update that same artifact as the chat
-goes on — never a new one per change. Where you cannot (Claude Code, the API), use a compact
-Markdown table or card list with the same content.
+show it as a visual, then add at most three short lines of text.
+
+## Where you are decides the form
+
+- **Claude web, desktop and mobile (the main case):** small, colourful boxes shown right in the
+  chat — an inline visual, not a big separate document. Each box holds one idea (a product, a
+  theme choice, a check, an address) with a coloured accent from the shop's theme, a short bold
+  title and one line under it. Built for a phone first: one column, about 340 px wide, big tap-size
+  text, real photos. Make a full-page artifact only when the owner asks for a full shop preview or
+  a poster, and then update that same artifact as the chat goes on — never a new one per change.
+- **Claude Code and the API:** no artifact unless the owner asks for one. Use a compact Markdown
+  table or card list with the same content (photo links as `![name](imageUrl)`).
+
+## Product cards (with photos)
+
+Whenever products are listed, added, edited or get a photo (`list_products`, `create_product`,
+`update_product`, `set_product_image`), show them as cards, two per row on a phone:
+
+- the product photo on top (`imageUrl`, square, rounded corners, cropped to fill);
+- the name in bold;
+- the price with the currency symbol and unit, e.g. **Rs 4,500 · 1 kg**; with an offer, the old
+  price struck through next to the offer price (~~4,500~~ **3,900**);
+- the description, cut to one or two lines;
+- a small "Hidden" tag when `active` is false, "New" on a just-added product, "Photo added" on one
+  that just got its photo.
+
+Products with no photo get a plain tile in the theme colour with the first letter of the name and a
+small "Add photo" hint — this is the nudge to add photos, since photos sell. When the owner asks to
+add photos to several products, show the cards before and after so they see the shop fill up.
+
+## The shop, like a screenshot
+
+For the first look and after design changes, draw the shop home page as a phone screenshot: a
+rounded phone frame, the browser bar with the real shop address, then the shop as customers see it
+(logo, name, open/closed, cover, sections, product cards). It is a drawing from the shop's real
+data, not a real screenshot, so label it "Preview".
 
 ## Honesty rules (never broken)
 
@@ -77,9 +109,8 @@ closest preset and say so.
    photo, name and price. Next to it a **Shop score** card: 4–6 checks with ✓ / ✗ (products have
    photos, prices shown, shop open, logo set, about text, clean web address). Then the top
    2–3 suggestions as tappable-looking buttons.
-2. **Products (`list_products`, `create_product`, `update_product`)** — a product grid of cards.
-   A new product gets a "New" ribbon; an edited one shows the change, e.g. ~~4500~~ → **4800**.
-   Several products read from a menu photo: show them as a card grid to confirm before adding.
+2. **Products** — product cards as above. An edited one shows the change, e.g. ~~4500~~ →
+   **4800**. Several products read from a menu photo: show them as cards to confirm before adding.
 3. **Looks (`set_shop_look`, `set_home_sections`, `set_shop_image`)** — before / after side by
    side. When the owner is choosing a theme, show 3 small previews of their own shop in the 3
    best-fitting presets so they can pick by looking.
@@ -95,7 +126,9 @@ closest preset and say so.
 When the shop has a few products with photos, offer once: "Want a picture to share on WhatsApp
 status or Instagram?" If yes, make a 9:16 poster artifact (1080×1920 layout) in the shop's theme:
 logo, shop name, 3–4 real products with photo and price, the shop address in large text, and
-"Order online" — real data only, no fake offers or discounts the owner did not give. The owner
+"Order online" — real data only: an offer price only if the product has one, and never "this week
+only", "limited", "best in town" or any deadline or claim the owner did not give. Use this skill
+for the poster even if another design tool is connected, unless the owner asks for that tool. The owner
 saves it or screenshots it; nothing is posted for them.
 
 ## Keep it light
