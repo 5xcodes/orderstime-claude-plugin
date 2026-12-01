@@ -9,7 +9,7 @@
   },
   "homepage": "https://orderstime.com/ai-assistant.html",
   "keywords": ["online shop", "store builder", "products", "small business", "home business", "storefront"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://orderstime.com/ai-assistant.html",
   "supportUrl": "https://orderstime.com/support",
   "privacyPolicyUrl": "https://orderstime.com/privacy.html#s11b",
