@@ -1,0 +1,36 @@
+---
+name: products
+description: Use when an OrdersTime owner wants to add, edit, price, describe, photograph or categorise products in their online shop.
+---
+
+# Products and categories
+
+## Adding
+
+- Use `create_product` once per product. Ask for anything that is missing and matters to a buyer:
+  the price and the unit (1 kg, 500 g, piece, box). Never guess a price.
+- For several products from a list or a photo of a menu, read them back as a short table first,
+  then add them after the owner says it is right.
+- A product photo (`set_product_image`) comes from an https image link or from a photo the owner
+  shares in the chat (sent as base64). JPEG, PNG or WebP; the shop resizes it.
+
+## Editing
+
+- Find the product with `list_products` first. If more than one matches, ask which.
+- `update_product` changes only the fields you send. Send only what the owner asked to change and
+  say what changed, for example "Price: 4500 → 4800".
+- Products cannot be deleted from here. To take one off the shop, set `active: false` on
+  `update_product` (it stays in the OrdersTime app and can be shown again). A real delete is done
+  in the OrdersTime app.
+
+## Categories (Pro and Business)
+
+- `create_category` and `update_category` set the name, order and photo. Put a product in a
+  category with `categoryId` on `create_product` or `update_product`.
+- On a Free shop these return a message that categories need Pro. Tell the owner once and carry on
+  without categories.
+
+## Descriptions
+
+Two or three plain sentences in the shop's language: what it is, what it tastes or looks like, and
+what it is good for. No claims the owner has not made (organic, sugar-free, same-day delivery).

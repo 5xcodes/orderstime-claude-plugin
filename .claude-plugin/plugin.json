@@ -1,0 +1,17 @@
+{
+  "name": "orderstime",
+  "version": "1.0.0",
+  "description": "Set up and update your OrdersTime online shop by chatting: products, categories, the home page, shop settings, opening hours, order rules, the business profile and the shop web address — with a visual preview of your shop after every change. No access to customers, orders, payments, team, bank details or taxes, and nothing is ever deleted.",
+  "author": {
+    "name": "5XCODES (Pvt) Ltd",
+    "email": "orderstime@5xcodes.com",
+    "url": "https://orderstime.com"
+  },
+  "homepage": "https://orderstime.com/ai-assistant.html",
+  "keywords": ["online shop", "store builder", "products", "small business", "home business", "storefront"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://orderstime.com/ai-assistant.html",
+  "supportUrl": "https://orderstime.com/support",
+  "privacyPolicyUrl": "https://orderstime.com/privacy.html#s11b",
+  "termsOfServiceUrl": "https://orderstime.com/terms.html"
+}
