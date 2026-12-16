@@ -5,8 +5,13 @@ home page, set hours and order rules, edit your business profile and find a bett
 Claude shows you a preview of your shop after every change, and can make a poster to share on
 WhatsApp status or Instagram.
 
-**What it can never do:** see customers, orders, payments, team, bank details or taxes, or delete
-anything. Every change is checked on the OrdersTime server and recorded in your shop's activity log.
+**Orders, customers and payments — only if you turn it on:** on Pro and Business you can let this
+connection see your orders, shop requests, customers and payments, and record or correct a payment
+after you say yes in the chat (Online shop › AI assistant). Both are off until you turn them on.
+
+**What it can never do:** create, change or delete orders or customers, delete a payment, touch team,
+bank details or taxes, or delete anything. Every change is checked on the OrdersTime server and
+recorded in your shop's activity log.
 
 ## Connect
 

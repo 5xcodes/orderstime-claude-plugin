@@ -14,8 +14,10 @@ description: Use when an OrdersTime owner wants to change how their online shop 
 - Home-page sections (`set_home_sections`) replace the whole list, so start from what `get_shop`
   returned and change only what the owner asked. A sensible order for most shops: banner, featured
   products, categories, reviews, gallery.
-- Photos (`set_shop_image`) come from an https image link or a photo the owner shares in the chat:
-  logo, cover, banner, gallery or category. Banner and gallery sections then use those uploaded photos.
+- Photos (`set_shop_image`) come from a photo the owner shares in the chat, an https image link or
+  a free photo found online (see the `products` skill, "Photos from online": 3–4 choices first,
+  Pexels / Unsplash or CC0 only): logo, cover, banner, gallery or category. Banner and gallery sections then use
+  those uploaded photos.
 - Banner text is plain words only — no links and no HTML.
 - Keep the about text (`update_shop_text`) short and true; ask for anything you do not know.
 

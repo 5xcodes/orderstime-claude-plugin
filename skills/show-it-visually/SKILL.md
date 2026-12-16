@@ -49,7 +49,9 @@ data, not a real screenshot, so label it "Preview".
   (`imageUrl`, `logoUrl`, `coverUrl`) and the real shop address (`shopAddress.url`). Never invent
   products, prices, reviews, ratings, sales numbers or photos.
 - When a photo is missing, draw a plain tile with the product's first letter in the theme colour —
-  never a stock photo.
+  never put a stock photo in a preview as if it were theirs. When the owner asks for photos from
+  online, show the choices (cards marked "Choice 1–4", where each is from) and, after they pick and
+  it is uploaded, the card with the real saved `imageUrl` (`products` skill, "Photos from online").
 - Label every shop picture **"Preview — the live shop may look slightly different"** and give the
   real link (`shopAddress.url`) as a button: "Open my shop".
 - On a Free shop, preview only what `get_shop` returned (the simple Free page: logo, name,

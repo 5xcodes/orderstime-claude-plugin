@@ -1,7 +1,7 @@
 {
   "name": "orderstime",
-  "version": "1.0.2",
-  "description": "Set up and update your OrdersTime online shop by chatting: products, categories, the home page, shop settings, opening hours, order rules, the business profile and the shop web address — with a visual preview of your shop after every change. No access to customers, orders, payments, team, bank details or taxes, and nothing is ever deleted.",
+  "version": "1.1.0",
+  "description": "Set up and update your OrdersTime online shop by chatting: products, categories, the home page, shop settings, opening hours, order rules, the business profile and the shop web address — with a visual preview of your shop after every change. Only if the owner turns it on (Pro and Business): see orders, customers and payments and record a payment after the owner says yes. Never team, bank details or taxes, and nothing is ever deleted.",
   "author": {
     "name": "5XCODES (Pvt) Ltd",
     "email": "orderstime@5xcodes.com",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://orderstime.com/ai-assistant.html",
   "keywords": ["online shop", "store builder", "products", "small business", "home business", "storefront"],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./icon.png",
   "documentationUrl": "https://orderstime.com/ai-assistant.html",
   "supportUrl": "https://orderstime.com/support",
   "privacyPolicyUrl": "https://orderstime.com/privacy.html#s11b",

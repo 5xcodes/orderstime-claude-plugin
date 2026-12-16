@@ -1,14 +1,20 @@
 ---
 name: get-started
-description: Use when an OrdersTime shop owner first connects, asks what OrdersTime can do, asks to look at or improve their online shop, or asks for something the OrdersTime tools never reach - customers, orders, payments, team, bank details, taxes - or to delete anything.
+description: Use when an OrdersTime shop owner first connects, asks what OrdersTime can do, asks to look at or improve their online shop, or asks about orders, requests, customers or payments, or asks for something the OrdersTime tools never reach - team, bank details, taxes - or to delete anything.
 ---
 
 # Get started with an OrdersTime shop
 
 OrdersTime tools work on one online shop: its products, categories, home page, settings, opening
-hours, order rules, business profile and web address. They cannot see customers, orders, payments,
-team, bank details or taxes, and they cannot delete anything. Say so plainly if the owner asks for
-any of those, and point them to the OrdersTime app.
+hours, order rules, business profile and web address. They never reach team, bank details or taxes,
+and never delete anything.
+
+Orders, shop order requests, customers and payments are read only, and only when the tools list has
+`list_orders`, `list_requests`, `list_customers` or `list_payments`. That happens when the owner turned
+them on for this connection in OrdersTime › Online shop › AI assistant (Pro, Business or trial; Claude
+and ChatGPT only). Use those tools when they are there. When they are not, say plainly that this
+connection cannot see them and where the owner can turn them on. Nothing can create, change, accept or
+delete an order, request, customer or payment.
 
 ## First look
 
